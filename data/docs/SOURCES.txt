@@ -1,0 +1,8 @@
+Verify the summaries against official text:
+https://www.indiacode.nic.in/bitstream/123456789/15793/1/aA2019-29.pdf  (Code on Wages)
+https://www.indiacode.nic.in/bitstream/123456789/16823/1/aA2020-36.pdf  (Code on Social Security)
+https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf  (OSH Code note)
+https://api.sci.gov.in/supremecourt/2021/18032/18032_2021_7_1502_69584_Judgement_17-Mar-2026.pdf
+https://www.barandbench.com/view-point/the-next-phase-of-workforce-compliance-what-the-newly-notified-central-labour-rules-mean-for-employers  (OSH rule 69)
+https://www.sgcms.com/regulatory-updates/epfo-wage-ceiling-increased-from-15000-to-25000/
+(.txt on purpose, so it is not indexed.)

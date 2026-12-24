@@ -1,0 +1,151 @@
+[
+  {
+    "question": "By what date must monthly salary be paid?",
+    "reference": "Monthly wages must be paid before the expiry of the 7th day of the following month.",
+    "sources": [
+      "wages.md"
+    ],
+    "key_facts": [
+      "7th day of the following month"
+    ]
+  },
+  {
+    "question": "I resigned. How soon must my pending wages be paid?",
+    "reference": "Wages due must be paid within 2 working days.",
+    "sources": [
+      "wages.md"
+    ],
+    "key_facts": [
+      "within 2 working days"
+    ]
+  },
+  {
+    "question": "What is the maximum deduction an employer can make from wages?",
+    "reference": "Total deductions cannot exceed 50 per cent of wages in a wage period.",
+    "sources": [
+      "wages.md"
+    ],
+    "key_facts": [
+      "cannot exceed 50 per cent"
+    ]
+  },
+  {
+    "question": "What are the daily and weekly working hour limits?",
+    "reference": "No more than 8 hours in a day or 48 hours in a week.",
+    "sources": [
+      "working_hours.md"
+    ],
+    "key_facts": [
+      "8 hours in a day or 48 hours"
+    ]
+  },
+  {
+    "question": "How many overtime hours are allowed per quarter under the central rules?",
+    "reference": "Overtime cannot exceed 144 hours in a quarter.",
+    "sources": [
+      "working_hours.md"
+    ],
+    "key_facts": [
+      "144 hours"
+    ]
+  },
+  {
+    "question": "How many days must I work to get annual leave with wages?",
+    "reference": "At least 180 days in a calendar year, earning one day of leave for every 20 days worked.",
+    "sources": [
+      "working_hours.md"
+    ],
+    "key_facts": [
+      "180 days or more",
+      "every 20 days worked"
+    ]
+  },
+  {
+    "question": "What is the current PF wage ceiling?",
+    "reference": "25,000 rupees per month from 17 September 2026.",
+    "sources": [
+      "provident_fund.md"
+    ],
+    "key_facts": [
+      "25,000 rupees per month"
+    ]
+  },
+  {
+    "question": "What percentage do employee and employer contribute to provident fund?",
+    "reference": "Each contributes 12 per cent of wages; 10 per cent for specifically notified establishments.",
+    "sources": [
+      "provident_fund.md"
+    ],
+    "key_facts": [
+      "employee contributes 12 per cent"
+    ]
+  },
+  {
+    "question": "Is a fixed-term employee eligible for gratuity after one year?",
+    "reference": "Yes, after 1 year of continuous service, paid pro rata.",
+    "sources": [
+      "gratuity.md"
+    ],
+    "key_facts": [
+      "after 1 year of continuous service"
+    ]
+  },
+  {
+    "question": "How is gratuity calculated for a monthly-rated employee?",
+    "reference": "Last drawn monthly wages x 15 / 26 x years of service.",
+    "sources": [
+      "gratuity.md"
+    ],
+    "key_facts": [
+      "15 / 26"
+    ]
+  },
+  {
+    "question": "How long is maternity leave for a woman with two surviving children?",
+    "reference": "12 weeks, of which not more than 6 weeks before delivery.",
+    "sources": [
+      "maternity_benefit.md"
+    ],
+    "key_facts": [
+      "two or more surviving children"
+    ]
+  },
+  {
+    "question": "How many days must a woman have worked to qualify for maternity benefit?",
+    "reference": "At least 80 days in the 12 months before the expected date of delivery.",
+    "sources": [
+      "maternity_benefit.md"
+    ],
+    "key_facts": [
+      "at least 80 days"
+    ]
+  },
+  {
+    "question": "Does an adoptive mother of a two-year-old get maternity benefit?",
+    "reference": "Yes, 12 weeks from handover; the three-month age limit was held unconstitutional.",
+    "sources": [
+      "maternity_benefit.md"
+    ],
+    "key_facts": [
+      "age limit unconstitutional"
+    ]
+  },
+  {
+    "question": "What is the exact rupee amount of the maternity medical bonus?",
+    "reference": null,
+    "sources": [],
+    "key_facts": []
+  },
+  {
+    "question": "How many days of paternity leave does a private sector employee get?",
+    "reference": null,
+    "sources": [],
+    "key_facts": []
+  },
+  {
+    "question": "What is the income tax slab rate for salary above 15 lakh?",
+    "reference": null,
+    "sources": [],
+    "key_facts": []
+  }
+]
